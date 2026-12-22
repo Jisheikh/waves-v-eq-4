@@ -62,3 +62,4 @@ Adopt the habit of level matching with the output trim before you judge any move
 Waves and V EQ 4 are trademarks of Waves Audio Ltd. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Plugin behavior and available controls may differ between releases.
 
 <!-- m:e1b3b6e231 -->
+
